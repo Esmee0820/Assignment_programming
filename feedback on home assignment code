@@ -1,0 +1,8 @@
+Notebook feedback:
+•	You imported all the packages in one go in the first cell – very neat.
+•	Smart that you’ve checked whether the files were found before plotting.
+•	Your comments are clear and it is easy to understand the thought process behind your code.
+•	I like the colour chosen for the histogram :)
+Possible improvements:
+•	The file names are hardcoded right now, since the data file names are typed directly into the code. You could use os.listdir and look for “anatomical” and “uniformity” in the names, so it also works in case someone would want to use your code on their own computer (or so that it works with other concepts as well).
+•	The brain map code misses a threshold = 0.1 right now, so values below that level are also included right now. 
